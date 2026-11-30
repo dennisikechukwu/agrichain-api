@@ -32,5 +32,5 @@ build/
 ### VS Code ###
 
 ### Environment variables — never commit the real .env ###
-config.bat
 node_modules
+.env
