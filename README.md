@@ -127,3 +127,7 @@ docker run -p 8080:8080 --env-file .env agrichain-api
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+## Author
+
+Built by [Dennis Ikechukwu](https://github.com/dennisikechukwu) · [dennislab.me](https://www.dennislab.me)
